@@ -8,7 +8,8 @@ The project implements a complete data processing workflow, following software e
 **Key Features:**
 * **Software Engineering with Python:** Clean code practices and modular structure.
 * **Data Repository Management:** Handling different data formats and storage types.
-* **ETL Pipeline:** * **Extract:** Fetching relevant data from sources.
+* **ETL Pipeline:** 
+    * **Extract:** Fetching relevant data from sources.
     * **Transform:** Data cleaning, handling missing values, and type conversion.
     * **Load:** Saving the processed data into a destination repository.
 * **Automation:** Streamlining the pipeline for recurring data updates.
