@@ -1,4 +1,4 @@
-# Python ETL Pipeline: Data Processing Mastery 🚀
+# Python ETL Pipeline: Data Processing
 
 This repository contains my final project for the **Data Processing** course. The goal of this project is to build a robust and automated ETL (Extract, Transform, Load) pipeline using Python to generate high-quality datasets for data-driven projects.
 
