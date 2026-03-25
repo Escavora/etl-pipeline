@@ -1,0 +1,11 @@
+# Menjalankan skrip
+python main.py
+
+# Menjalankan unit test pada folder tests
+python -m pytest tests/
+
+# Menjalankan test coverage pada folder tests
+python -m pytest tests/ --cov=utils --cov-report=term-missing
+
+# URL Google Sheets:
+https://docs.google.com/spreadsheets/d/1qyCUfVxGEr-RyvnWCbhN5NBJKoyxw_ip2CXaIFy3HRk/edit

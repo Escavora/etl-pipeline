@@ -1,0 +1,54 @@
+# --- SECRETS & CREDENTIALS (Sangat Penting!) ---
+# Mengabaikan file JSON yang berisi kunci akses API
+*.json
+# Jika ada file JSON tertentu yang WAJIB diunggah (misal config umum), 
+# gunakan tanda seru untuk mengecualikannya, contoh: !config.json
+google-sheets-api.json
+.env
+*.pem
+*.key
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- VIRTUAL ENVIRONMENT ---
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# --- DATA & LOGS ---
+# Mengabaikan dataset lokal agar repo tidak berat
+*.csv
+*.xlsx
+*.sql
+*.sqlite
+*.log
+data/
+output/
+
+# --- IDE & SYSTEM ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
